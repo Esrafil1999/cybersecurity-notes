@@ -1,4 +1,4 @@
-# Nmap Field Notes — Evasion, Scripting, and Reading Results Like a Tester
+# Advanced Nmap Cyber Security Notes
 
 I have been scanning networks with Nmap since my CEH days, and the biggest lesson I learned is simple: the scan is the easy part. Knowing what the output means, and knowing when the output is lying to you, is the actual skill. These are my working notes. Only scan networks and hosts you own or have written permission to test.
 
