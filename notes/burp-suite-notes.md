@@ -2,6 +2,8 @@
 
 By Md Esrafil Hossen — Cybersecurity Professional, Founder & CEO, Synvora IT
 
+![Advanced Burp Suite Pro Cyber Security Notes](../assets/burp-suite-pro-banner.png)
+
 I work in Burp Suite Professional. I used the Pro subscription before, it has expired for now, and I will renew it in January when I start cybersecurity work again. This note is written for Pro, the way I actually use it: Scanner with crawl and audit, Collaborator for out-of-band findings, Intruder at full speed, session handling for modern applications, and the extensions that do the heavy work. Only test applications you own or have written permission to test.
 
 ## 1. Scanner: crawl first, then audit, then think
