@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Python for Cybersecurity Researchers by Md Esrafil Hossen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04222b"/>
+      <stop offset="0.55" stop-color="#073642"/>
+      <stop offset="1" stop-color="#0b3b57"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd43b"/>
+      <stop offset="1" stop-color="#4dabf7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="190" fill="#ffffff" opacity="0.04"/>
+  <circle cx="90" cy="580" r="170" fill="#ffffff" opacity="0.04"/>
+  <rect x="70" y="55" width="1060" height="520" rx="22" fill="#03161d" fill-opacity="0.72" stroke="#2b7a8c" stroke-width="2"/>
+  <circle cx="112" cy="97" r="10" fill="#ff5f57"/>
+  <circle cx="144" cy="97" r="10" fill="#febc2e"/>
+  <circle cx="176" cy="97" r="10" fill="#28c840"/>
+  <text x="600" y="104" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="24" fill="#9fd8e8">research-lab: ~/python</text>
+  <line x1="70" y1="132" x2="1130" y2="132" stroke="#1d5566" stroke-width="2"/>
+  <text x="130" y="215" font-family="Consolas, Menlo, monospace" font-size="34" fill="#7ee787">$ python3 --research</text>
+  <text x="130" y="315" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#ffffff">Python for</text>
+  <text x="130" y="400" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="url(#accent)">Cybersecurity Researchers</text>
+  <text x="132" y="462" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#d7eef5">Automation  |  Network research  |  Forensics  |  Tool building</text>
+  <rect x="132" y="492" width="190" height="6" rx="3" fill="url(#accent)"/>
+  <text x="132" y="545" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#ffffff">Md Esrafil Hossen <tspan fill="#9fd8e8">| Synvora IT</tspan></text>
+</svg>
