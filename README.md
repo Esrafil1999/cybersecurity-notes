@@ -10,6 +10,10 @@ I write these notes for myself, and I keep them public so other testers can use 
 - `scripts/` — small Bash and Python scripts I use for security labs and testing
 - `ROADMAP.md` — what I am writing next
 
+## Notes
+
+- [Networking for Cybersecurity](notes/networking-for-cybersecurity-notes.md) - 100 sections, from OSI and TCP/IP to DNS, TLS, wireless, attacks and defense.
+
 ## How I write
 
 - One new note or script every day. Small, correct, and something I can explain out loud if someone asks.
