@@ -1,4 +1,4 @@
-![Networking for Cybersecurity](banner.png)
+![Networking for Cybersecurity](../assets/networking-banner.png)
 
 # Networking for Cybersecurity
 
