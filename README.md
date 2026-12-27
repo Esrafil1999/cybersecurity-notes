@@ -13,6 +13,7 @@ I write these notes for myself, and I keep them public so other testers can use 
 ## Notes
 
 - [Networking for Cybersecurity](notes/networking-for-cybersecurity-notes.md) - 100 sections, from OSI and TCP/IP to DNS, TLS, wireless, attacks and defense.
+- [Operating System Security Basics](https://github.com/Esrafil1999/operating-system-security-basics) - OS security concepts, kernel vs. user mode, access control, memory protections, secure boot, patching and hardening.
 
 ## How I write
 
