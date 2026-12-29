@@ -15,6 +15,7 @@ I write these notes for myself, and I keep them public so other testers can use 
 - [Networking for Cybersecurity](notes/networking-for-cybersecurity-notes.md) - 100 sections, from OSI and TCP/IP to DNS, TLS, wireless, attacks and defense.
 - [Operating System Security Basics](https://github.com/Esrafil1999/operating-system-security-basics) - OS security concepts, kernel vs. user mode, access control, memory protections, secure boot, patching and hardening.
 
+
 ## How I write
 
 - One new note or script every day. Small, correct, and something I can explain out loud if someone asks.
@@ -35,3 +36,4 @@ Md Esrafil Hossen — Founder and CEO, Synvora IT (Dhaka, Bangladesh). Cybersecu
 
 - GitHub: https://github.com/Esrafil1999
 - Website: https://synvorait.com
+[TCP, UDP, DNS, DHCP and NAT: A Visual Guide for Penetration Testers](https://github.com/Esrafil1999/tcp-udp-dns-dhcp-nat-visual-guide) - visual book on packet evidence, Wireshark, Nmap, IPv6 and AI integrated network -security.
