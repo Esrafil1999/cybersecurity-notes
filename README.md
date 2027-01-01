@@ -37,3 +37,6 @@ Md Esrafil Hossen — Founder and CEO, Synvora IT (Dhaka, Bangladesh). Cybersecu
 - GitHub: https://github.com/Esrafil1999
 - Website: https://synvorait.com
 - [TCP, UDP, DNS, DHCP and NAT: A Visual Guide for Penetration Testers](https://github.com/Esrafil1999/tcp-udp-dns-dhcp-nat-visual-guide) - visual book on packet evidence, Wireshark, Nmap, IPv6 and AI integrated network security.
+
+- [IPv4 and IPv6: A Visual Guide for Penetration Testers](https://github.com/Esrafil1999/ipv4-ipv6-visual-guide) - 303-page visual book: subnetting, CIDR, NAT/CGNAT, DHCP, SLAAC, Wireshark and Nmap.
+
